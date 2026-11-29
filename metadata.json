@@ -1,0 +1,6 @@
+{
+  "name": "City Smile for Dentistry | سيتي سمايل لطب الأسنان",
+  "description": "عيادة سيتي سمايل لطب الأسنان - أمام مطعم الخطيب، شارع الستين، صنعاء، اليمن. رعاية حديثة لصحة الفم والأسنان وحجز المواعيد عبر واتساب.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
