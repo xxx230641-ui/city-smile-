@@ -1,7 +1,8 @@
 import { FormEvent, useEffect, useState } from 'react';
 import { motion } from 'motion/react';
-import { AlertCircle, CheckCircle2, MessageCircle } from 'lucide-react';
+import { AlertCircle, CheckCircle2 } from 'lucide-react';
 import { CLINIC_INFO, TRANSLATIONS } from '../data/clinicData';
+import { WhatsAppIcon } from './WhatsAppIcon';
 import {
   BookingFormValues,
   BookingValidationErrors,
@@ -148,7 +149,7 @@ export function BookingSection({ lang, preselectedService }: BookingSectionProps
                   rel="noopener noreferrer"
                   className="inline-flex items-center justify-center gap-2.5 px-6 py-3.5 text-sm sm:text-base font-bold text-white bg-[#15803D] hover:bg-[#166534] rounded-xl transition-colors"
                 >
-                  <MessageCircle className="w-5 h-5" aria-hidden="true" />
+                  <WhatsAppIcon className="w-6 h-6 shrink-0" />
                   <span>{t.openWhatsAppAgain}</span>
                 </a>
                 <button
@@ -334,7 +335,7 @@ export function BookingSection({ lang, preselectedService }: BookingSectionProps
                   type="submit"
                   className="inline-flex items-center justify-center gap-2.5 px-7 py-3.5 text-base font-bold text-[#163B27] bg-[#F2B048] hover:bg-[#E39E32] rounded-xl transition-all duration-150 hover:-translate-y-0.5 shadow-sm cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#163B27]"
                 >
-                  <MessageCircle className="w-5 h-5" aria-hidden="true" />
+                  <WhatsAppIcon className="w-6 h-6 shrink-0" />
                   <span>{t.submitCta}</span>
                 </button>
 

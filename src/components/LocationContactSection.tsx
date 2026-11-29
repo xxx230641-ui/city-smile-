@@ -1,7 +1,8 @@
 import { motion } from 'motion/react';
-import { Clock, ExternalLink, Instagram, MapPin, MessageCircle, Phone } from 'lucide-react';
+import { Clock, ExternalLink, Instagram, MapPin, Phone } from 'lucide-react';
 import { CLINIC_INFO, OPENING_HOURS, TRANSLATIONS } from '../data/clinicData';
 import { Language } from '../utils/booking';
+import { WhatsAppIcon } from './WhatsAppIcon';
 
 interface LocationContactSectionProps {
   lang: Language;
@@ -78,7 +79,7 @@ export function LocationContactSection({ lang }: LocationContactSectionProps) {
                     rel="noopener noreferrer"
                     className="inline-flex items-center justify-center gap-2 px-4 py-2.5 text-sm font-bold text-[#163B27] bg-[#F2B048] hover:bg-[#E39E32] rounded-xl transition-colors"
                   >
-                    <MessageCircle className="w-4 h-4" aria-hidden="true" />
+                    <WhatsAppIcon className="w-5 h-5 shrink-0" />
                     <span>{t.whatsappNow}</span>
                   </a>
                 </div>

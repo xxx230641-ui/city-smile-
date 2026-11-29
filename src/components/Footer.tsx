@@ -1,6 +1,7 @@
-import { Instagram, MapPin, MessageCircle, Phone } from 'lucide-react';
+import { Instagram, MapPin, Phone } from 'lucide-react';
 import { CLINIC_INFO, TRANSLATIONS } from '../data/clinicData';
 import { Language } from '../utils/booking';
+import { WhatsAppIcon } from './WhatsAppIcon';
 
 interface FooterProps {
   lang: Language;
@@ -88,7 +89,7 @@ export function Footer({ lang }: FooterProps) {
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 hover:text-white transition-colors"
                 >
-                  <MessageCircle className="w-4 h-4 text-[#95C11F]" aria-hidden="true" />
+                  <WhatsAppIcon className="w-5 h-5 shrink-0" />
                   <span>{lang === 'ar' ? 'واتساب العيادة' : 'Clinic WhatsApp'}</span>
                 </a>
               </li>
